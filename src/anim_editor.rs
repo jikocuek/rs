@@ -2050,7 +2050,7 @@ impl Editor {
             asset_type,
             target_refs: refs,
             name: default_name,
-            description: format!("Published from Rustudio ({asset_type})"),
+            description: format!("Published from ZSTUDIO ({asset_type})"),
             status: if signed_in {
                 PublishStatus::Idle
             } else {
@@ -4268,7 +4268,7 @@ impl Editor {
                         );
                         ui.add_space(4.0);
                         ui.label(
-                            egui::RichText::new("Rustudio will use its built-in Animation Editor & Avatar tools for now. Connect to the internet and tap Retry to download the official plugins.")
+                            egui::RichText::new("ZSTUDIO will use its built-in Animation Editor & Avatar tools for now. Connect to the internet and tap Retry to download the official plugins.")
                                 .small()
                                 .color(theme::TEXT_DIM),
                         );

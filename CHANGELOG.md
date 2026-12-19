@@ -2,8 +2,12 @@
 
 ## Unreleased
 
+### Build fix
+- `vendor/egui/src/memory/` is now a single file `memory.rs` (the folder was missing from the CI checkout: "file not found for module `memory`").
+
 ### UI refresh
 - New look for the whole editor from one place (`crates/rustudio-engine/src/theme.rs`): cooler ink palette, rounder windows, menus, buttons and panel tabs, soft shadows under floating windows and menus, an accent outline on hover and press, filled slider tracks.
+- App renamed to ZSTUDIO (launcher label, window title, file-picker root, APK file name). Package name unchanged so updates keep working.
 - Android: short fades (0.14 s) for menus, windows and collapsing sections. Desktop keeps Studio's instant menus.
 
 ## v1.0.9-r3 (2026-12-01)

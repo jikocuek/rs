@@ -1460,7 +1460,7 @@ pub fn run() -> eframe::Result<()> {
         height: 64,
     };
     let mut viewport = egui::ViewportBuilder::default()
-        .with_title("rustudio")
+        .with_title("ZSTUDIO")
         .with_app_id("rustudio")
         .with_inner_size(size)
         .with_icon(icon);

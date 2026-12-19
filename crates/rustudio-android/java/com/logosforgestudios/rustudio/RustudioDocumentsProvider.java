@@ -85,14 +85,14 @@ public class RustudioDocumentsProvider extends DocumentsProvider {
         final File filesDir = context.getFilesDir();
         if (filesDir != null) {
             ensureDirExists(filesDir);
-            addRootRow(result, ROOT_ID_INTERNAL, "Rustudio", "App Data (Settings, State, Logs)", filesDir, iconRes);
+            addRootRow(result, ROOT_ID_INTERNAL, "ZSTUDIO", "App Data (Settings, State, Logs)", filesDir, iconRes);
         }
 
         final File externalDir = context.getExternalFilesDir(null);
         if (externalDir != null) {
             ensureDirExists(externalDir);
             if (externalDir.isDirectory()) {
-                addRootRow(result, ROOT_ID_EXTERNAL, "Rustudio", "External Data (Places, Assets)", externalDir, iconRes);
+                addRootRow(result, ROOT_ID_EXTERNAL, "ZSTUDIO", "External Data (Places, Assets)", externalDir, iconRes);
             }
         }
 
@@ -100,7 +100,7 @@ public class RustudioDocumentsProvider extends DocumentsProvider {
         if (cacheDir != null) {
             ensureDirExists(cacheDir);
             if (cacheDir.isDirectory()) {
-                addRootRow(result, ROOT_ID_CACHE, "Rustudio", "Cache", cacheDir, iconRes);
+                addRootRow(result, ROOT_ID_CACHE, "ZSTUDIO", "Cache", cacheDir, iconRes);
             }
         }
 
